@@ -12,7 +12,7 @@
 
 ### 👨‍💻 About Me
 
-I am a final-year Mathematics student at Bandung Institute of Technology (ITB) with a profound passion for data-driven problem solving and software validation. I enjoy building end-to-end data pipelines, turning raw unstructured data into actionable insights, and engineering reliable predictive models.
+I am a Mathematics graduate at Bandung Institute of Technology (ITB) with a profound passion for data-driven problem solving and software validation. I enjoy building end-to-end data pipelines, turning raw unstructured data into actionable insights, and engineering reliable predictive models.
 
 - 🔭 **Currently focusing on:** Advanced SQL Data Modeling, BI Dashboarding, and Time-Series Forecasting.
 - 🌱 **Consistently learning:** System optimization and rigorous mathematical validation for ML architectures.
